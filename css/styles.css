@@ -1,0 +1,28 @@
+h1{
+   color:darkgreen;
+   font-family:cursive;
+   text-align:center;
+}
+body{
+    background-color:skyblue;
+}
+p{
+    color:brown;
+    font-family:serif;
+    text-align:center;
+
+}
+a:hover{
+    text-decoration:underline;
+    color:darkgreen;
+}
+a{
+    color:brown;
+}
+ul{
+    text-align:center;
+    font-style:italic;
+    list-style-position: inside;
+}
+
+
